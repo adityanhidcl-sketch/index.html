@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Infotech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background-color: #f7fafc;
+        }
+        .text-sai-green {
+            color: #10B981;
+        }
+        .bg-sai-green {
+            background-color: #10B981;
+        }
+        .border-sai-green {
+            border-color: #10B981;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8 text-sai-green">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0v.622a2.25 2.25 0 01-.144 1.06l-1.556 1.555A.75.75 0 0017.25 10.5h-8.5a.75.75 0 00-.53 1.28l1.556 1.555A2.25 2.25 0 015.25 15v.622" />
+                </svg>
+                <h1 class="text-2xl sm:text-3xl font-bold text-gray-900">Sai Infotech</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="text-gray-600 hover:text-sai-green font-medium transition duration-300">About Us</a>
+                <a href="#services" class="text-gray-600 hover:text-sai-green font-medium transition duration-300">Services</a>
+                <a href="#products" class="text-gray-600 hover:text-sai-green font-medium transition duration-300">Products</a>
+                <a href="#contact" class="text-gray-600 hover:text-sai-green font-medium transition duration-300">Contact Us</a>
+            </nav>
+            <button id="menu-button" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-inset focus:ring-sai-green">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 transition duration-300">About Us</a>
+                <a href="#services" class="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 transition duration-300">Services</a>
+                <a href="#products" class="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 transition duration-300">Products</a>
+                <a href="#contact" class="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 transition duration-300">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-12">
+
+        <!-- Hero Section -->
+        <section class="container mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+            <div class="bg-white rounded-3xl shadow-xl p-8 sm:p-12 lg:p-16">
+                <span class="inline-block text-sai-green text-sm font-semibold tracking-wide uppercase mb-3">Your Problem, Our Solutions</span>
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900 mb-6">
+                    IT Solutions & Digital Excellence
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
+                    We are a professionally managed company with over 5 years of experience, specializing in providing comprehensive IT solutions and digital marketing services.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#services" class="bg-sai-green text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-emerald-600 transition duration-300 transform hover:scale-105">
+                        Our Services
+                    </a>
+                    <a href="#contact" class="bg-gray-200 text-gray-800 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-300 transition duration-300 transform hover:scale-105">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Us Section -->
+        <section id="about" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="md:order-2">
+                    <!-- Placeholder image for the 'About Us' section -->
+                    <img src="https://placehold.co/600x400/10B981/ffffff?text=About+Us" alt="About Sai Infotech" class="rounded-3xl shadow-lg w-full h-auto">
+                </div>
+                <div class="md:order-1">
+                    <h3 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">About Us</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Sai InfoTech is a Government of India certified company (MSME, GST, GeM) with 5+ years of experience in providing Server, Desktop & Laptop Annual Maintenance Contracts (AMC) in Delhi NCR. Our team is composed of highly qualified and experienced professionals dedicated to delivering excellent service.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        We believe every business deserves a unique online presence that reflects its brand and engages its audience. We take a personalized approach to every project, working closely with clients to understand their goals and industry trends. Our goal is to help businesses achieve their online goals by delivering high-quality work and measurable results.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Services Section -->
+        <section id="services" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Our Services</h3>
+                <p class="text-gray-600 max-w-3xl mx-auto">We offer a wide range of services to meet all your IT and digital marketing needs.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-3xl shadow-md p-8 text-center transition-transform transform hover:scale-105">
+                    <div class="bg-sai-green text-white rounded-full p-4 inline-block mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75A2.25 2.25 0 0015.75 1.5h-2.25m-7.5 0h7.5m-7.5 0V.75m7.5 0V.75M9 20.25h6" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Hardware & Software Solutions</h4>
+                    <p class="text-gray-600">Desktop/Laptop Repairing, AMC, Server Installation & Management, Printer Support.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white rounded-3xl shadow-md p-8 text-center transition-transform transform hover:scale-105">
+                    <div class="bg-sai-green text-white rounded-full p-4 inline-block mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Web Design & Development</h4>
+                    <p class="text-gray-600">Unique and responsive website design, web development, and e-commerce solutions.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white rounded-3xl shadow-md p-8 text-center transition-transform transform hover:scale-105">
+                    <div class="bg-sai-green text-white rounded-full p-4 inline-block mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.75a4.5 4.5 0 004.5-4.5v-13.5a3 3 0 00-3-3h-9a3 3 0 00-3 3v11.25a3 3 0 003 3H16.5" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 11.25v2.25m4.5-2.25v2.25m-4.5 0v.75m4.5-.75v.75m-4.5 3h.008v.008h-.008v-.008z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Digital Marketing</h4>
+                    <p class="text-gray-600">SEO, Social Media Optimization, Facebook and Google Marketing, Email Marketing.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white rounded-3xl shadow-md p-8 text-center transition-transform transform hover:scale-105">
+                    <div class="bg-sai-green text-white rounded-full p-4 inline-block mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">CCTV & Biometric Services</h4>
+                    <p class="text-gray-600">Installation and support for CCTV cameras, intercoms, and biometric machines.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="bg-white rounded-3xl shadow-md p-8 text-center transition-transform transform hover:scale-105">
+                    <div class="bg-sai-green text-white rounded-full p-4 inline-block mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 10.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5h.008v.008h-.008v-.008zm-11.25 0h.008v.008h-.008v-.008zm-.75 0h.008v.008h-.008v-.008z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Graphic Design</h4>
+                    <p class="text-gray-600">Professional logo design, banner design, and social media post design.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Our Products</h3>
+                <p class="text-gray-600 max-w-3xl mx-auto">We provide a range of genuine IT products to enhance your home or office setup.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Product Card Example -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="https://placehold.co/600x400/10B981/ffffff?text=Assembled+Desktop" alt="Assembled Desktop" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold mb-1">Assembled Desktops</h4>
+                        <p class="text-sm text-gray-500">High-performance custom-built systems.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="https://placehold.co/600x400/10B981/ffffff?text=Laptops" alt="Laptops" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold mb-1">Laptops</h4>
+                        <p class="text-sm text-gray-500">HP, Dell, Lenovo, Asus and more.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="https://placehold.co/600x400/10B981/ffffff?text=Servers" alt="Servers" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold mb-1">Servers</h4>
+                        <p class="text-sm text-gray-500">Windows Server 2022, Dell, HP.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="https://placehold.co/600x400/10B981/ffffff?text=CCTV+Cameras" alt="CCTV Cameras" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold mb-1">CCTV Cameras</h4>
+                        <p class="text-sm text-gray-500">CP Plus and Hikvision brands.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="https://placehold.co/600x400/10B981/ffffff?text=Biometric+Systems" alt="Biometric Systems" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold mb-1">Biometric Systems</h4>
+                        <p class="text-sm text-gray-500">ESSL, CP Plus for attendance.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <img src="https://placehold.co/600x400/10B981/ffffff?text=Software" alt="Software" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold mb-1">Software</h4>
+                        <p class="text-sm text-gray-500">Tally Prime, Windows, Microsoft Office.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Contact Us</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto">We'd love to hear from you. Reach out to us for any inquiries or support.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div class="bg-white rounded-3xl shadow-xl p-8 space-y-6">
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Registered Office</h4>
+                        <p class="text-gray-600">A-2/157 Nand Nagari, Delhi - 110093</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Branch Office</h4>
+                        <p class="text-gray-600">C-181 Nyay Khand 2, Indirapuram, Ghaziabad, Uttar Pradesh - 201014</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">General Inquiry</h4>
+                        <p class="text-gray-600">Email: <a href="mailto:info@saiinfotech.co.in" class="text-sai-green hover:underline">info@saiinfotech.co.in</a></p>
+                        <p class="text-gray-600">Email: <a href="mailto:saiinfotech162@gmail.com" class="text-sai-green hover:underline">saiinfotech162@gmail.com</a></p>
+                        <p class="text-gray-600">Mobile: +91-9958852507, 9015411555</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Connect with us on Social Media</h4>
+                        <div class="flex space-x-4 mt-2">
+                            <a href="#" class="text-gray-500 hover:text-sai-green transition duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.253.148 4.773 1.914 4.85 4.85.058 1.265.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.148 3.253-1.914 4.773-4.85 4.85-1.265.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-3.253-.148-4.773-1.914-4.85-4.85-.058-1.265-.07-1.646-.07-4.85s.012-3.584.07-4.85c.148-3.253 1.914-4.773 4.85-4.85 1.265-.058 1.646-.07 4.85-.07zm0-2.163c-3.633 0-4.075.016-5.5.085-4.505.207-7.25 2.85-7.458 7.371-.069 1.425-.085 1.867-.085 5.5s.016 4.075.085 5.5c.207 4.505 2.85 7.25 7.371 7.458 1.425.069 1.867.085 5.5.085s4.075-.016 5.5-.085c4.521-.208 7.164-2.85 7.371-7.371.069-1.425.085-1.867.085-5.5s-.016-4.075-.085-5.5c-.208-4.521-2.85-7.164-7.371-7.371-1.425-.069-1.867-.085-5.5-.085zm0 5.836c-3.414 0-6.163 2.748-6.163 6.164s2.749 6.164 6.163 6.164 6.164-2.749 6.164-6.164-2.749-6.164-6.164-6.164zm0 10.164c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z"/></svg>
+                            </a>
+                            <a href="#" class="text-gray-500 hover:text-sai-green transition duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11.233 19h-2.92v-10.485h2.92v10.485zm4.843 0h-2.92v-5.263c0-.986-.021-1.282-.047-1.571-.089-.968-.669-1.921-2.213-1.921-1.603 0-2.28 1.196-2.28 2.955v5.799h-2.92s.039-9.563 0-10.485h2.92v1.365c.394-.658.878-1.58 2.628-1.58 3.52 0 4.153 2.311 4.153 6.708v4.062z"/></svg>
+                            </a>
+                            <a href="#" class="text-gray-500 hover:text-sai-green transition duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .733.593 1.324 1.325 1.324h21.351c.732 0 1.324-.592 1.324-1.325v-21.35c0-.732-.592-1.325-1.324-1.325zm-11.375 18.175c-3.14 0-5.7-2.56-5.7-5.7s2.56-5.7 5.7-5.7 5.7 2.56 5.7 5.7-2.56 5.7-5.7 5.7zm6.75-10.5c-.75 0-1.35-.6-1.35-1.35s.6-1.35 1.35-1.35 1.35.6 1.35 1.35-.6 1.35-1.35 1.35z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative rounded-3xl overflow-hidden shadow-xl">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.583594191375!2d77.29173007530598!3d28.66986507565342!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfddc0c7a5f6b%3A0xc3f94c0b4843b0d4!2sNand%20Nagri%20Delhi%2C%20Delhi%20110093!5e0!3m2!1sen!2sin!4v1700676451662!5m2!1sen!2sin" 
+                        class="w-full h-96 md:h-full" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Sai Infotech. All Rights Reserved.</p>
+            <p class="mt-2 text-sm">Your Problem Our Solutions</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
